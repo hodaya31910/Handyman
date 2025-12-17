@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="dark scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>הנדימן ואיש גבס - עבודות גבס ותיקונים לבית</title>
+    <meta name="description" content="שירותי הנדימן וגבס ברמה הגבוהה ביותר" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@300;400;500;700;900&family=Spline+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ea580c", // Orange 600
+              "primary-hover": "#c2410c", // Orange 700
+              "accent": "#9f1239", // Rose 800
+              "background-light": "#18181b", // Zinc 900
+              "background-page": "#09090b", // Zinc 950
+              "surface-light": "#27272a", // Zinc 800
+              "border-light": "#3f3f46", // Zinc 700
+              "text-main": "#f4f4f5", // Zinc 100
+              "text-muted": "#a1a1aa", // Zinc 400
+            },
+            fontFamily: {
+              "display": ["Spline Sans", "Noto Sans Hebrew", "sans-serif"],
+              "body": ["Noto Sans Hebrew", "sans-serif"],
+            },
+            borderRadius: {
+              "DEFAULT": "1rem",
+              "lg": "2rem",
+              "xl": "3rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+
+    <style>
+      body {
+        font-family: "Noto Sans Hebrew", sans-serif;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: "Spline Sans", "Noto Sans Hebrew", sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #09090b; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #3f3f46; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ea580c; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body class="bg-background-page text-text-main overflow-x-hidden antialiased selection:bg-primary/30 selection:text-primary-foreground">
+    <div id="root"></div>
+  </body>
+</html>
